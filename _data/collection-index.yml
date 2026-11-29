@@ -1940,3 +1940,9 @@
   repository: https://github.com/mchawa/eidos
   ociReference: ghcr.io/mchawa/eidos
   ownerId: 78374013
+- name: MOTSELL Compose Check
+  maintainer: MOTSELL
+  contact: https://github.com/motsell/compose-check/issues
+  repository: https://github.com/motsell/compose-check
+  ociReference: ghcr.io/motsell/compose-check
+  ownerId: 358690819
