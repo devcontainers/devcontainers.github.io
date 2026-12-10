@@ -1940,3 +1940,9 @@
   repository: https://github.com/mchawa/eidos
   ociReference: ghcr.io/mchawa/eidos
   ownerId: 78374013
+- name: Smili Dev Container Features
+  maintainer: dev-smili
+  contact: https://github.com/dev-smili/devcontainer-features/issues
+  repository: https://github.com/dev-smili/devcontainer-features
+  ociReference: ghcr.io/dev-smili/devcontainer-features
+  ownerId: 301364445
