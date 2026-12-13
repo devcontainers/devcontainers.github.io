@@ -1920,7 +1920,7 @@
   maintainer: Raineworks
   contact: https://github.com/raine-works/devcontainer-features/issues
   repository: https://github.com/raine-works/devcontainer-features
-  ociReference: ghcr.io/raine-works/devcontainer-features
+  ociReference: ghcr.io/devcontainers/features/docker-in-docker
   ownerId: 49534559
 - name: enchantments
   maintainer: Jartan LLC
