@@ -1940,3 +1940,9 @@
   repository: https://github.com/mchawa/eidos
   ociReference: ghcr.io/mchawa/eidos
   ownerId: 78374013
+- name: Testence browser testing
+  maintainer: kiselas
+  contact: https://github.com/kiselas/testence-devcontainers/issues
+  repository: https://github.com/kiselas/testence-devcontainers
+  ociReference: ghcr.io/kiselas/testence-devcontainers
+  ownerId: 70576848
