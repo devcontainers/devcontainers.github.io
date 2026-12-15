@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Agentic Software Engineers
+  maintainer: Agentic Software Engineers
+  contact: https://github.com/agentic-software-engineers/devcontainer-features/issues
+  repository: https://github.com/agentic-software-engineers/devcontainer-features
+  ociReference: ghcr.io/agentic-software-engineers/devcontainer-features
+  ownerId: 234686534
