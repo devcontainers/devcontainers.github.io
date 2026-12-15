@@ -1277,6 +1277,12 @@
   repository: https://github.com/blooop/devcontainer-templates
   ociReference: ghcr.io/blooop/devcontainer-templates
   ownerId: 1213400
+- name: devcontainer features by prplecake
+  maintainer: Matthew Jorgensen (prplecake)
+  contact: https://github.com/prplecake/devcontainer-features/issues
+  repository: https://github.com/prplecake/devcontainer-features
+  ociReference: ghcr.io/prplecake/devcontainer-features
+  ownerId: 83595468
 - name: Ziglang devcontainer Template
   maintainer: fardragon
   contact: https://github.com/fardragon/devcontainers-zig-template/issues
@@ -1940,3 +1946,9 @@
   repository: https://github.com/1solomonwakhungu/typst-dev-container
   ociReference: ghcr.io/1solomonwakhungu/typst-dev-container/templates
   ownerId: 65043605
+- name: Mattbusel LLM tools and Tensorust MCP
+  maintainer: Matthew Busel (@Mattbusel)
+  contact: https://github.com/Mattbusel/devcontainer-features/issues
+  repository: https://github.com/Mattbusel/devcontainer-features
+  ociReference: ghcr.io/mattbusel/devcontainer-features
+  ownerId: 183046053
