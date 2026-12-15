@@ -1815,6 +1815,12 @@
   repository: https://github.com/aqua/devcontainer-gcloud
   ociReference: ghcr.io/aqua/devcontainer-gcloud
   ownerId: 72682
+- name: ngrok (via official APT repo) feature by aqua
+  maintainer: aqua
+  contact: https://github.com/aqua/devcontainer-ngrok/issues
+  repository: https://github.com/aqua/devcontainer-ngrok
+  ociReference: ghcr.io/aqua/devcontainer-ngrok
+  ownerId: 72682
 - name: Dev Container features by kuju63
   maintainer: kuju63
   contact: https://github.com/kuju63/devcontainer-features/issues
