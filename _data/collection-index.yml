@@ -1940,3 +1940,9 @@
   repository: https://github.com/mchawa/eidos
   ociReference: ghcr.io/mchawa/eidos
   ownerId: 78374013
+- name: Autotouch AI Dev Container Features
+  maintainer: Autotouch AI
+  contact: https://github.com/Autotouch-AI/devcontainer-features/issues
+  repository: https://github.com/Autotouch-AI/devcontainer-features
+  ociReference: ghcr.io/autotouch-ai/devcontainer-features
+  ownerId: 201174573
