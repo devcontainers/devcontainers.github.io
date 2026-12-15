@@ -1815,6 +1815,12 @@
   repository: https://github.com/aqua/devcontainer-gcloud
   ociReference: ghcr.io/aqua/devcontainer-gcloud
   ownerId: 72682
+- name: ngrok (via official APT repo) feature by aqua
+  maintainer: aqua
+  contact: https://github.com/aqua/devcontainer-ngrok/issues
+  repository: https://github.com/aqua/devcontainer-ngrok
+  ociReference: ghcr.io/aqua/devcontainer-ngrok
+  ownerId: 72682
 - name: Dev Container features by kuju63
   maintainer: kuju63
   contact: https://github.com/kuju63/devcontainer-features/issues
@@ -1946,3 +1952,27 @@
   repository: https://github.com/Autotouch-AI/devcontainer-features
   ociReference: ghcr.io/autotouch-ai/devcontainer-features
   ownerId: 201174573
+- name: Testence browser testing
+  maintainer: kiselas
+  contact: https://github.com/kiselas/testence-devcontainers/issues
+  repository: https://github.com/kiselas/testence-devcontainers
+  ociReference: ghcr.io/kiselas/testence-devcontainers
+  ownerId: 70576848
+- name: GridPin
+  maintainer: GridPin maintainers
+  contact: https://github.com/gridpin/devcontainer-features/issues
+  repository: https://github.com/gridpin/devcontainer-features
+  ociReference: ghcr.io/gridpin/devcontainer-features
+  ownerId: 301769080
+- name: Typst Dev Container
+  maintainer: Solomon Wakhungu
+  contact: https://github.com/1solomonwakhungu/typst-dev-container/issues
+  repository: https://github.com/1solomonwakhungu/typst-dev-container
+  ociReference: ghcr.io/1solomonwakhungu/typst-dev-container/templates
+  ownerId: 65043605
+- name: Mattbusel LLM tools and Tensorust MCP
+  maintainer: Matthew Busel (@Mattbusel)
+  contact: https://github.com/Mattbusel/devcontainer-features/issues
+  repository: https://github.com/Mattbusel/devcontainer-features
+  ociReference: ghcr.io/mattbusel/devcontainer-features
+  ownerId: 183046053
