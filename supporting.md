@@ -205,6 +205,23 @@ Ona fully adheres to the Dev Container Specification, so you can define portable
 
 For details on constraints, customization, and automation options, see the [Ona Dev Container docs](https://ona.com/docs/ona/configuration/devcontainer/overview).
 
+### <a href="#runcode" name="runcode" class="anchor"> RunCode </a>
+
+[RunCode](https://runcode.io/) provides cloud development environments. Each workspace is a Linux virtual machine with VS Code in the browser, and can also be reached over SSH from a desktop editor. When a repository has a `devcontainer.json`, RunCode reads it and sets up the workspace from it.
+
+#### <a href="#runcode-specific-limitations" name="runcode-specific-limitations" class="anchor"> Product specific limitations </a>
+
+RunCode applies `devcontainer.json` to the workspace's virtual machine instead of running a container:
+
+- The base image (from `image`, the `FROM` line of a Dockerfile, or the Compose service) selects the language and version to install. Dockerfile steps after `FROM` are not run.
+- Features are installed with their own install scripts. `docker-in-docker`, `docker-outside-of-docker`, `common-utils` and `sshd` are skipped because the machine already provides them, and `desktop-lite` is skipped because there is no desktop.
+- With `dockerComposeFile`, the other services start with Docker Compose.
+- Lifecycle commands run on the machine: `initializeCommand`, `onCreateCommand`, `updateContentCommand` and `postCreateCommand` once, `postStartCommand` and `postAttachCommand` on every start.
+- `forwardPorts` are opened. Extensions in `customizations.vscode.extensions` are installed from Open VSX, from verified publishers only.
+- Container-only properties such as `runArgs`, `mounts` and `remoteUser` are ignored.
+
+More details: [RunCode setup files](https://runcode.io/docs/configuration).
+
 
 ### <a href="#schema" name="schema" class="anchor"> Schema </a>
 
