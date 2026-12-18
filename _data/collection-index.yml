@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: MOTSELL Compose Check
+  maintainer: MOTSELL
+  contact: https://github.com/motsell/compose-check/issues
+  repository: https://github.com/motsell/compose-check
+  ociReference: ghcr.io/motsell/compose-check
+  ownerId: 358690819
