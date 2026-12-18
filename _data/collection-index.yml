@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Caprock
+  maintainer: dspv
+  contact: https://github.com/dspv/devcontainer-features/issues
+  repository: https://github.com/dspv/devcontainer-features
+  ociReference: ghcr.io/dspv/devcontainer-features
+  ownerId: 26961487
