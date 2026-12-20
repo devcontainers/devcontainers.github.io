@@ -1976,3 +1976,15 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: UBI 10 Templates
+  maintainer: faangbait
+  contact: https://github.com/faangbait/devcontainers/issues
+  repository: https://github.com/faangbait/devcontainers
+  ociReference: ghcr.io/faangbait/devcontainers
+  ownerId: 101474875
+- name: DNF Features for RHEL and UBI
+  maintainer: faangbait
+  contact: https://github.com/faangbait/dnf-features/issues
+  repository: https://github.com/faangbait/dnf-features
+  ociReference: ghcr.io/faangbait/dnf-features
+  ownerId: 101474875
