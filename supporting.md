@@ -75,6 +75,14 @@ See [devenv documentation](https://devenv.sh/integrations/codespaces-devcontaine
 
 Press <kbd>cmd/ctrl</kbd>+<kbd>shift</kbd>+<kbd>p</kbd> or <kbd>F1</kbd> and select the **Generate Dev Container files** command to get started!
 
+### <a href="#depot" name="depot" class="anchor"> Depot </a>
+
+[Depot](https://depot.dev/) builds container images on remote builders. Dev container tools that build images with `docker buildx build`, such as the [Dev Container CLI](#devcontainer-cli) and the [VS Code Dev Containers extension](#dev-containers), can send those builds to Depot and share one build cache across a team.
+
+To set it up, install the Depot CLI, connect your project with `depot init`, and run `depot configure-docker`. No changes to `devcontainer.json` are needed. Depot only builds the image. The dev container itself still runs wherever your tool starts it.
+
+See the [Depot documentation](https://depot.dev/docs/container-builds/how-to-guides/devcontainers) for details.
+
 ### <a href="#dev-containers" name="dev-containers" class="anchor"> VS Code Dev Containers extension </a>
 
 The [Visual Studio Code Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) lets you use a [Docker container](https://docker.com) as a full-featured development environment. It allows you to open any folder inside (or mounted into) a container and take advantage of Visual Studio Code's full feature set. There is more information in the Dev Containers [documentation](https://code.visualstudio.com/docs/remote/containers).
