@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: dvorst
+  maintainer: dvorst
+  contact: https://github.com/dvorst/devcontainer-features/issues
+  repository: https://github.com/dvorst/devcontainer-features
+  ociReference: ghcr.io/dvorst/devcontainer-features
+  ownerId: 87502756
