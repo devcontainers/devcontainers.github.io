@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Carbium Dev Container Features
+  maintainer: Carbium
+  contact: https://github.com/carbium-sh/devcontainer-features/issues
+  repository: https://github.com/carbium-sh/devcontainer-features
+  ociReference: ghcr.io/carbium-sh/devcontainer-features
+  ownerId: 359695640
