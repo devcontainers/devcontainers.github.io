@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Blood Dev Container Template
+  maintainer: J. Zebedee (@jzebedee)
+  contact: https://github.com/jzebedee/blood-devcontainer/issues
+  repository: https://github.com/jzebedee/blood-devcontainer
+  ociReference: ghcr.io/jzebedee/blood-devcontainer
+  ownerId: 1896945
