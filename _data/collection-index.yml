@@ -1976,3 +1976,8 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Automatio Dev Container Features
+  maintainer: Automatio
+  contact: https://github.com/automatio-co/devcontainer-features/issues
+  repository: https://github.com/automatio-co/devcontainer-features
+  ociReference: registry.gitlab.com/automatio-ai/cli/features
