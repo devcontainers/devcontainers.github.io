@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: LibreDB Studio
+  maintainer: LibreDB
+  contact: https://github.com/libredb/devcontainer-features/issues
+  repository: https://github.com/libredb/devcontainer-features
+  ociReference: ghcr.io/libredb/devcontainer-features
+  ownerId: 251081537
