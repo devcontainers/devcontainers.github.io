@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: loadcap, a queue for heavy commands
+  maintainer: Ibrahem-al
+  contact: https://github.com/Ibrahem-al/devcontainer-features/issues
+  repository: https://github.com/Ibrahem-al/devcontainer-features
+  ociReference: ghcr.io/ibrahem-al/devcontainer-features
+  ownerId: 208964588
