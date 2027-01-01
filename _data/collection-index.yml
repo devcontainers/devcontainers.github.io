@@ -1976,3 +1976,9 @@
   repository: https://github.com/Mattbusel/devcontainer-features
   ociReference: ghcr.io/mattbusel/devcontainer-features
   ownerId: 183046053
+- name: Koji Dev Container Features
+  maintainer: Felipe Coletti
+  contact: https://github.com/felipe-coletti/koji-devcontainer-features/issues
+  repository: https://github.com/felipe-coletti/koji-devcontainer-features
+  ociReference: ghcr.io/felipe-coletti/koji-devcontainer-features
+  ownerId: 83978518
